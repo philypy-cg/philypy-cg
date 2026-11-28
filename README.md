@@ -8,7 +8,7 @@
 - 🎓 **Pós Graduado em Engenharia de Dados**
 - 🎓 **Pós Graduado em Engenharia de Machine Learning**
 - 🎓 **MBA em Administração e Governança de Banco de Dados**
-- 🎓 **Pós Graduado em Governança e Auditoria de TEcnologia da Informação*
+- 🎓 **Pós Graduado em Governança e Auditoria de TEcnologia da Informação**
 - 🎓 **Pós Graduado em Proteção de Dados e Segurança da Informação**
 - ⚖️ **Formação em Direito com base em LGPD e Compliance de Dados**
 
