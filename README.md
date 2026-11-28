@@ -8,6 +8,8 @@
 - 🎓 **Pós Graduado em Engenharia de Dados**
 - 🎓 **Pós Graduado em Engenharia de Machine Learning**
 - 🎓 **MBA em Administração e Governança de Banco de Dados**
+- 🎓 **Pós Graduado em Governança e Auditoria de TEcnologia da Informação*
+- 🎓 **Pós Graduado em Proteção de Dados e Segurança da Informação**
 - ⚖️ **Formação em Direito com base em LGPD e Compliance de Dados**
 
 💡 Atualmente dedico-me à **Engenharia e Governança de Dados**, com experiência em **migração, modelagem, pipelines ETL, qualidade e segurança da informação**, aplicando práticas de **DataOps e Data Governance**.
